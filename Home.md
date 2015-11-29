@@ -33,6 +33,7 @@ Pounds - Invalid
 QCurrency -Valid
 432 (432), 213q (213), Q3-23q (215), Q5 (320), Q2-45 (175), 1-23 (87), 2-11q (139)
 QCurrency -InValid
-Q2-x5q (invalid character), Qq (missing value)
+Q5-65q (should be written as Q6-1q), 23-222 (should be written as 26-30), Q2-x5q (invalid character), Qq (missing value)
 
-
+##Remarks
+1. At the moment there is a limit of 5 characters in the numbers when converted to p/q to stop the program from spiralling into stack overflow or number format exceptions.  So for pounds max is £999.99p or 99999p. For Q max is Q999.64q or 99999q. Anything bigger will result in Invalid input

@@ -5,7 +5,7 @@ Welcome to the CoinChangeApp wiki!
 3. Internet connectivity is required to download the dependencies from mavenCentral using gradle
 
 ##Steps to follow to run the app
-1. Source zip attached. If it cant be downloaded, please download the source zip from https://github.com/praveengs/CoinChangeApp 
+1. Please download the source zip from https://github.com/praveengs/CoinChangeApp 
 2. Unzip the files into a local directory
 3. Open a command prompt and change into the directory
 4. run the following command
